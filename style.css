@@ -1,0 +1,29 @@
+@import url("styles/header.css");
+@import url("styles/banner.css");
+@import url("styles/carrossel.css");
+@import url("styles/topicos.css");
+@import url("styles/contato.css");
+@import url("styles/rodape.css");
+
+:root {
+    --cor-de-fundo: #EBECEE;
+    --cor-menu-hamburguer: #FFFFFF;
+    --verde-claro: #A1BC98;
+    --verde-escuro: #87a77f;
+    --branco: #FFFFFF;
+    --verde-degrade: linear-gradient(98deg, #546351 35.49%, #8bc07f 165.37%);
+    --azul-escuro: #002F52;
+    --preto-degrade: rgba(0, 0, 0, 0.85);
+    --preto: #000000;
+    --cinza: #474646;
+    --cinza-claro: #858585;
+    --fonte-principal: "Poppins";
+    --fonte-secundaria: "Josefin Sans";
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    font-family: var(--fonte-principal);
+    font-size: 1em;
+    font-weight: 400;
+}
